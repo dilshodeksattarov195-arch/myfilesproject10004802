@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authsonnect",
+        "uuid": 2823576,
+        "checksum": "lfo1wb"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
